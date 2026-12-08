@@ -42,7 +42,9 @@ header{background:linear-gradient(160deg,var(--bl) 0%,var(--bl2) 100%);padding:0
 .articles{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-bottom:48px}
 .article-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(0,55,150,.08);transition:transform .2s,box-shadow .2s}
 .article-card:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(0,55,150,.15)}
-.card-img{width:100%;height:180px;object-fit:cover;background:linear-gradient(135deg,#ddeeff,#eef4ff);display:flex;align-items:center;justify-content:center;font-size:3rem}
+.card-img{width:100%;height:180px;overflow:hidden;background:#ddeeff}
+.card-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.article-card:hover .card-img img{transform:scale(1.04)}
 .card-body{padding:20px}
 .card-tag{display:inline-block;background:#EEF4FF;color:var(--bl);font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:50px;margin-bottom:10px}
 .card-title{font-size:1rem;font-weight:700;line-height:1.5;margin-bottom:8px;color:#1a1a2e}
@@ -89,7 +91,7 @@ footer a{color:#7a9acc}
   <div class="articles">
 
     <a href="/blog/sentaku-diy-kiken/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case3-before.jpg" alt="外壁洗浄施工前" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">基礎知識</span>
         <div class="card-title">外壁洗浄はDIYで大丈夫？さいたま市で失敗が多い5つの危険と業者に頼む判断基準</div>
@@ -99,7 +101,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/gaiheki-hojo/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case1-after.jpg" alt="外壁洗浄施工後" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">費用・料金</span>
         <div class="card-title">外壁洗浄に補助金・助成金は使える？さいたま市周辺での確認方法とコツ</div>
@@ -109,7 +111,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/saitama-gaiheki-jirei/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case2-after.jpg" alt="ベランダ洗浄施工後" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">施工事例</span>
         <div class="card-title">さいたま市の外壁洗浄の施工事例｜築年数別・汚れ別の費用と仕上がり目安</div>
@@ -119,7 +121,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/sentaku-gyosha-erabi/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case4-after.jpg" alt="看板洗浄施工後" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">業者選び</span>
         <div class="card-title">外壁洗浄業者の失敗しない選び方｜さいたま市で比較すべき7つのポイント</div>
@@ -129,7 +131,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/gaiheki-yogore-jiki/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case1-before.jpg" alt="外壁コケ洗浄前" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">お役立ち情報</span>
         <div class="card-title">外壁洗浄のベストシーズンはいつ？さいたま市の季節別おすすめ時期</div>
@@ -139,7 +141,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/kouatsu-sentaku-nagare/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case3-after.jpg" alt="タイル外壁洗浄後" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">施工の流れ</span>
         <div class="card-title">専用洗剤洗浄の作業の流れを解説｜さいたま市の外壁洗浄は当日どう進む？</div>
@@ -149,7 +151,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/gaiheki-toso-vs-sentaku/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/case2-before.jpg" alt="ベランダ洗浄前" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">基礎知識</span>
         <div class="card-title">外壁塗装と外壁洗浄の違いは？さいたま市で迷ったときの選び方</div>
@@ -159,7 +161,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/gaiheki-koke-genin/" class="article-card">
-      <div class="card-img">🔵</div>
+      <div class="card-img"><img src="/images/hero-before.jpg" alt="外壁コケ全面" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">汚れ・劣化対策</span>
         <div class="card-title">外壁にコケが生える原因と対策｜さいたま市の洗浄で再発も防ぐ</div>
@@ -169,7 +171,7 @@ footer a{color:#7a9acc}
     </a>
 
     <a href="/blog/saitama-gaiheki-sentaku-hiyou/" class="article-card">
-      <div class="card-img">🏠</div>
+      <div class="card-img"><img src="/images/case4-before.jpg" alt="看板洗浄前" loading="lazy"></div>
       <div class="card-body">
         <span class="card-tag">費用・料金</span>
         <div class="card-title">さいたま市で外壁洗浄する費用相場は？業者の選び方も解説</div>
