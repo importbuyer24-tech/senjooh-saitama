@@ -107,7 +107,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--bl);height
 .btn-y:hover{background:var(--y2)}
 .btn-wh{background:var(--wh);color:var(--bl);font-weight:900;font-size:1rem;padding:16px 28px;text-decoration:none;border:3px solid var(--wh);display:inline-block;transition:.15s}
 .btn-wh:hover{background:var(--bl-pale);border-color:var(--bl)}
-.h-content{padding:80px 32px 60px 5%;display:flex;flex-direction:column;justify-content:center}.h-photo{display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}.h-photo-img{position:relative;overflow:hidden}.h-photo-img img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.9)}.h-photo-img .h-label{position:absolute;top:12px;left:12px;font-size:.65rem;font-weight:900;letter-spacing:.12em;padding:4px 12px;z-index:3;border-radius:2px;color:#fff}.h-label.before{background:#E83030}.h-label.after{background:#0055CC}.h-mascot-wrap{display:flex;align-items:flex-end;justify-content:center;padding-bottom:20px;background:linear-gradient(to left,rgba(0,30,100,.3),transparent)}.h-mascot{display:flex;justify-content:center;align-items:flex-end}
+.h-content{padding:80px 32px 60px 5%;display:flex;flex-direction:column;justify-content:center}.h-photo{display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}.h-photo-img{position:relative;overflow:hidden}.h-photo-img img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.9);object-position:center center}.h-photo-img .h-label{position:absolute;top:12px;left:12px;font-size:.65rem;font-weight:900;letter-spacing:.12em;padding:4px 12px;z-index:3;border-radius:2px;color:#fff}.h-label.before{background:#E83030}.h-label.after{background:#0055CC}.h-mascot-wrap{display:flex;align-items:flex-end;justify-content:center;padding-bottom:20px;background:linear-gradient(to left,rgba(0,30,100,.3),transparent)}.h-mascot{display:flex;justify-content:center;align-items:flex-end}
 .reason-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .mascot-hero{width:100%;max-width:200px;animation:fl 3.5s ease-in-out infinite}
 @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
@@ -433,11 +433,11 @@ dl.ft-info dd{margin-left:70px}
     </div>
     <div class="h-photo">
       <div class="h-photo-img">
-        <img src="/images/hero-before.jpg" alt="外壁洗浄前：コケ・黒ずみが広がった建物外壁">
+        <img src="/images/hero-before.jpg" alt="外壁洗浄前：コケ・黒ずみが広がった建物外壁" style="object-position:55% 45%">
         <span class="h-label before">BEFORE</span>
       </div>
       <div class="h-photo-img">
-        <img src="/images/hero-after.jpg" alt="外壁洗浄後：きれいになった建物外壁">
+        <img src="/images/hero-after.jpg" alt="外壁洗浄後：きれいになった建物外壁" style="object-position:45% 45%">
         <span class="h-label after">AFTER</span>
       </div>
     </div>
@@ -729,10 +729,8 @@ dl.ft-info dd{margin-left:70px}
     <div style="max-width:560px;margin:36px auto 0">
       <div class="tc" data-aos="zoom-in">
         <svg class="tc-ic" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-          <rect x="8" y="28" width="48" height="44" rx="4" fill="#06C755" stroke="#1a1a1a" stroke-width="2"/>
-          <circle cx="32" cy="18" r="14" fill="white" stroke="#1a1a1a" stroke-width="2.5"/>
-          <text x="32" y="22" text-anchor="middle" font-size="11" font-weight="900" font-family="sans-serif" fill="#06C755">TEST</text>
-          <path d="M 20 52 L 28 60 L 46 42" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="40" cy="40" r="36" fill="#EEF4FF" stroke="#0055CC" stroke-width="2.5"/>
+          <path d="M28 40 L36 48 L52 32" stroke="#0055CC" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <div>
           <h3><small>さいたま市内限定</small>無料テスト洗浄</h3>
