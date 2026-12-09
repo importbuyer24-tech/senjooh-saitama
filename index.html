@@ -1055,6 +1055,15 @@ dl.ft-info dd{margin-left:70px}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
 (function(){
+  // レート制限：30分に1回のみ送信可能
+  const RATE_KEY = 'senjooh_last_submit';
+  const RATE_LIMIT_MS = 30 * 60 * 1000;
+  const lastSubmit = localStorage.getItem(RATE_KEY);
+  const btn2 = document.getElementById('submitBtn');
+  if (lastSubmit && Date.now() - parseInt(lastSubmit) < RATE_LIMIT_MS) {
+    if (btn2) { btn2.disabled = true; btn2.textContent = '送信済み（30分後に再送信可）'; }
+  }
+
   const SUPA_URL = 'https://glwvlzbtwyktgsjqnjrf.supabase.co';
   const SUPA_KEY = 'sb_publishable_bxwK8nDaYPayt2vu6v-zFw_1byI4wR6';
   const sb = window.supabase?.createClient(SUPA_URL, SUPA_KEY);
@@ -1104,6 +1113,7 @@ dl.ft-info dd{margin-left:70px}
     try {
       const { error } = await sb.from('inquiries').insert([payload]);
       if (error) throw error;
+      localStorage.setItem(RATE_KEY, Date.now().toString());
       form.reset();
       show(true, 'お問い合わせを受け付けました。担当者より折り返しご連絡いたします。');
       btn.style.display = 'none';
